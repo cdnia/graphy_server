@@ -1,4 +1,4 @@
-FROM node:22.23.5-alpine3.23
+FROM node:22.24.0-alpine3.25
 COPY graphserver.js .
 COPY package.json .
 COPY UScities.json .
