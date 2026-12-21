@@ -5,9 +5,9 @@ COPY package.json .
 COPY UScities.json .
 RUN apk update && \
     apk add --no-cache \
-        busybox=1.38.0-r12 \
-        busybox-binsh=1.38.0-r12 \
-        ssl_client=1.38.0-r12 && \
+        'busybox>=1.38.0-r12' \
+        'busybox-binsh>=1.38.0-r12' \
+        'ssl_client>=1.38.0-r12' && \
     npm install
 EXPOSE 4000
 CMD ["node", "graphserver.js"]   
